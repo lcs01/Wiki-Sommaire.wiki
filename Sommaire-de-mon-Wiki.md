@@ -64,13 +64,13 @@ JAVA : https://github.com/lcs01/WikiJava   :
 
 2. Eclipse : https://github.com/lcs01/WikiJava/wiki/Eclipse
 
-3. Les Classes: https://github.com/lcs01/WikiJava/wiki/Les-classes
+3. Les classes: https://github.com/lcs01/WikiJava/wiki/Les-classes
 
-4. Les Méthodes : https://github.com/lcs01/WikiJava/wiki/Les-Methodes
+4. Les méthodes : https://github.com/lcs01/WikiJava/wiki/Les-methodes
 
-5. Les Objets : https://github.com/lcs01/WikiJava/wiki/Les-Objets
+5. Les Objets : https://github.com/lcs01/WikiJava/wiki/Les-objets
 
-6. Les Opérateurs : https://github.com/lcs01/WikiJava/wiki/Op%C3%A9rateurs
+6. Les Opérateurs : https://github.com/lcs01/WikiJava/wiki/Les-operateurs
 
 7. Algorithmique (en JAVA) : https://github.com/lcs01/WikiJava/wiki/Algorithmique-JAVA
 
