@@ -60,32 +60,32 @@ mySQL: https://github.com/lcs01/Wiki-mySQL  (Websites, base de données)
 ------------------------------------------------------------------------------------------------------------------
 JAVA : https://github.com/lcs01/WikiJava   : 
 
-Présentation : https://github.com/lcs01/WikiJava/wiki/Presentation
+1. Présentation : https://github.com/lcs01/WikiJava/wiki/Presentation
 
-Eclipse : https://github.com/lcs01/WikiJava/wiki/Eclipse
+2. Eclipse : https://github.com/lcs01/WikiJava/wiki/Eclipse
 
-Les Classes: https://github.com/lcs01/WikiJava/wiki/Les-classes
+3. Les Classes: https://github.com/lcs01/WikiJava/wiki/Les-classes
 
-Les Méthodes : https://github.com/lcs01/WikiJava/wiki/Les-Methodes
+4. Les Méthodes : https://github.com/lcs01/WikiJava/wiki/Les-Methodes
 
-Les Objets : https://github.com/lcs01/WikiJava/wiki/Les-Objets
+5. Les Objets : https://github.com/lcs01/WikiJava/wiki/Les-Objets
 
-Les Opérateurs : https://github.com/lcs01/WikiJava/wiki/Op%C3%A9rateurs
+6. Les Opérateurs : https://github.com/lcs01/WikiJava/wiki/Op%C3%A9rateurs
 
-Algorithmique (en JAVA) : https://github.com/lcs01/WikiJava/wiki/Algorithmique-JAVA
+7. Algorithmique (en JAVA) : https://github.com/lcs01/WikiJava/wiki/Algorithmique-JAVA
 
 --------------------------------------------------------------------------------------------------------------------
 JavaScript : https://github.com/lcs01/WikiJavaScript  (Websites, Applications mobiles) :
 
-Présentation : https://github.com/lcs01/WikiJavaScript/wiki/Presentation
+1. Présentation : https://github.com/lcs01/WikiJavaScript/wiki/Presentation
 
-Angular : https://github.com/lcs01/WikiJavaScript/wiki/Angular
+2. Angular : https://github.com/lcs01/WikiJavaScript/wiki/Angular
 
-jQuery: https://github.com/lcs01/WikiJavaScript/wiki/jQuery
+3. jQuery: https://github.com/lcs01/WikiJavaScript/wiki/jQuery
 
-nodeJS : https://github.com/lcs01/WikiJavaScript/wiki/nodeJS
+4. nodeJS : https://github.com/lcs01/WikiJavaScript/wiki/nodeJS
 
-vueJS : https://github.com/lcs01/WikiJavaScript/wiki/vueJS
+5. vueJS : https://github.com/lcs01/WikiJavaScript/wiki/vueJS
 --------------------------------------------------------------------------------------------------------------------
 Google: https://github.com/lcs01/Wiki-Google
 
