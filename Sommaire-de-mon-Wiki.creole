@@ -57,9 +57,19 @@ C# : https://github.com/lcs01/WikiCsharp
 Python : https://github.com/lcs01/WikiPython
 
 mySQL: https://github.com/lcs01/Wiki-mySQL  (Websites, base de données) 
+--------------------------------------------------------------------------------------------------------------------
+JavaScript : https://github.com/lcs01/WikiJavaScript  (Websites, Applications mobiles) :
 
-JavaScript : https://github.com/lcs01/WikiJavaScript  (Websites, Applications mobiles) 
---------------------------------------------------------
+Présentation : https://github.com/lcs01/WikiJavaScript/wiki/Presentation
+
+Angular : https://github.com/lcs01/WikiJavaScript/wiki/Angular
+
+jQuery: https://github.com/lcs01/WikiJavaScript/wiki/jQuery
+
+nodeJS : https://github.com/lcs01/WikiJavaScript/wiki/nodeJS
+
+vueJS : https://github.com/lcs01/WikiJavaScript/wiki/vueJS
+--------------------------------------------------------------------------------------------------------------------
 Google: https://github.com/lcs01/Wiki-Google
 
 Apple : https://github.com/lcs01/Wiki-Apple
