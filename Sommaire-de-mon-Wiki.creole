@@ -18,9 +18,13 @@ Computing : https://github.com/lcs01/WikiComputing
 Softwares : https://github.com/lcs01/Wiki-Softwares  : 
 
 Brackets: https://github.com/lcs01/Wiki-Softwares/wiki/Brackets
+
 DIA : https://github.com/lcs01/Wiki-Softwares/wiki/DIA
+
 Eclipse : https://github.com/lcs01/Wiki-Softwares/wiki/Eclipse
+
 Netbeans : https://github.com/lcs01/Wiki-Softwares/wiki/Netbeans
+
 Visual Studio Code : https://github.com/lcs01/Wiki-Softwares/wiki/Visual-Studio-Code
 --------------------------------------------------------------------------------------------------------
 BIOS : https://github.com/lcs01/WikiBIOS
