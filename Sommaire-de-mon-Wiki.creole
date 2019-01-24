@@ -57,6 +57,22 @@ C# : https://github.com/lcs01/WikiCsharp
 Python : https://github.com/lcs01/WikiPython
 
 mySQL: https://github.com/lcs01/Wiki-mySQL  (Websites, base de données) 
+-------------------------E--------------------------------------------------------------------------------------------
+JAVA : https://github.com/lcs01/WikiJava   : 
+
+Présentation : https://github.com/lcs01/WikiJava/wiki/Presentation
+
+Eclipse : https://github.com/lcs01/WikiJava/wiki/Eclipse
+
+Les Classes: https://github.com/lcs01/WikiJava/wiki/Les-classes
+
+Les Méthodes : https://github.com/lcs01/WikiJava/wiki/Les-Methodes
+
+Les Objets : https://github.com/lcs01/WikiJava/wiki/Les-Objets
+
+Les Opérateurs : https://github.com/lcs01/WikiJava/wiki/Op%C3%A9rateurs
+
+Algorithmique (en JAVA) : https://github.com/lcs01/WikiJava/wiki/Algorithmique-(en-JAVA)
 --------------------------------------------------------------------------------------------------------------------
 JavaScript : https://github.com/lcs01/WikiJavaScript  (Websites, Applications mobiles) :
 
