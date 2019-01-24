@@ -72,7 +72,7 @@ Les Objets : https://github.com/lcs01/WikiJava/wiki/Les-Objets
 
 Les Opérateurs : https://github.com/lcs01/WikiJava/wiki/Op%C3%A9rateurs
 
-Algorithmique (en JAVA) : https://github.com/lcs01/WikiJava/wiki/Algorithmique-(en-JAVA)
+Algorithmique (en JAVA) : https://github.com/lcs01/WikiJava/wiki/Algorithmique-JAVA
 
 --------------------------------------------------------------------------------------------------------------------
 JavaScript : https://github.com/lcs01/WikiJavaScript  (Websites, Applications mobiles) :
