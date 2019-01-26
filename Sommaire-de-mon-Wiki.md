@@ -84,7 +84,9 @@ https://github.com/lcs01/WikiDOM
 (1) Présentation https://github.com/lcs01/WikiTerminal/wiki/Presentation
 
 
-----------------------------------------------------------------------------------------------------------------------9/ Les logiciels :
+----------------------------------------------------------------------------------------------------------------------
+
+9/ Les logiciels :
 https://github.com/lcs01/Wiki-Softwares
 
 (1) Brackets  https://github.com/lcs01/Wiki-Softwares/wiki/Brackets
