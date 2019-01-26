@@ -15,22 +15,21 @@ Mes projets : https://github.com/lcs01/Wiki-Sommaire/wiki/Mes-projets
 
 
 
-1/ Linux: 
+[1 : Linux] 
 
 (1) Ubuntu
 
 
 
-----------------------------------------------------------------------------------------------------------------------
-2/ Windows :  
-https://github.com/lcs01/Wiki-Windows
+[2 : Windows https://github.com/lcs01/Wiki-Windows]
+
 
 (1) Présentation 
 
 
-----------------------------------------------------------------------------------------------------------------------
-3/ Apple  :
-https://github.com/lcs01/Wiki-Apple
+
+[3 : Apple https://github.com/lcs01/Wiki-Apple  ]
+
 
 (1) Présentation  https://github.com/lcs01/Wiki-Apple/wiki/Presentation
 
@@ -43,28 +42,27 @@ https://github.com/lcs01/Wiki-Apple
 (5) Apple Store  https://github.com/lcs01/Wiki-Apple/wiki/Apple-Store
 
 
-----------------------------------------------------------------------------------------------------------------------
-3/ Google :
-https://github.com/lcs01/Wiki-Google
+
+[4 : Google https://github.com/lcs01/Wiki-Google]
 
 (1) Moteur de recherche 
 
 
 
-----------------------------------------------------------------------------------------------------------------------
-4/ Android :
+
+[5 : Android ]
 
 
 
-----------------------------------------------------------------------------------------------------------------------
-5/ CPU :
+
+[6 : CPU ]
 
 
 (1) Présentation 
 
 
-----------------------------------------------------------------------------------------------------------------------
-6/ BIOS  :
+
+[7 :  BIOS  ]
 https://github.com/lcs01/WikiBIOS
 
 
@@ -72,24 +70,23 @@ https://github.com/lcs01/WikiBIOS
 
 
 
-----------------------------------------------------------------------------------------------------------------------
-7/ Dom :
+
+[8: Dom ]
 https://github.com/lcs01/WikiDOM  
 
 (1) Présentation 
 
 
-----------------------------------------------------------------------------------------------------------------------
-8/ Terminal :
+[9 : Terminal ]
  https://github.com/lcs01/WikiTerminal
 
 
 (1) Présentation https://github.com/lcs01/WikiTerminal/wiki/Presentation
 
 
-----------------------------------------------------------------------------------------------------------------------
 
-9/ Les logiciels :
+
+10/ Les logiciels :
 https://github.com/lcs01/Wiki-Softwares
 
 (1) Brackets  https://github.com/lcs01/Wiki-Softwares/wiki/Brackets
@@ -106,8 +103,8 @@ https://github.com/lcs01/Wiki-Softwares
 (5) Netbeans  https://github.com/lcs01/Wiki-Softwares/wiki/Netbeans
 
 
-----------------------------------------------------------------------------------------------------------------------
-6/  Cyber-Sécurité :
+
+[11 : Cyber-Sécurité ]
 
 (1) Cryptage
 
@@ -121,8 +118,8 @@ https://github.com/lcs01/Wiki-Softwares
 
 
 
-----------------------------------------------------------------------------------------------------------------------
-6/  Blockchain :
+
+[12 : Blockchain ]
 
 (1) Bitcoin
 
