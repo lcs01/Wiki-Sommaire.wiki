@@ -12,40 +12,36 @@ https://github.com/lcs01/WikiComputing
 
 
 ----------------------------------------------------------------------------------------------------------------------
-1/ Linux
+1/ Linux: 
 
 (1) Ubuntu
 
 
 
 ----------------------------------------------------------------------------------------------------------------------
-2/ Windows  
+2/ Windows :  
 https://github.com/lcs01/Wiki-Windows
 
 (1) Présentation 
 
 
 ----------------------------------------------------------------------------------------------------------------------
-3/ Apple  
+3/ Apple  :
 https://github.com/lcs01/Wiki-Apple
 
 (1) Présentation  https://github.com/lcs01/Wiki-Apple/wiki/Presentation
 
-
 (2) Iphone  https://github.com/lcs01/Wiki-Apple/wiki/IPhone
-
 
 (3). iOS
 
-
 (4) Macintosh  hhttps://github.com/lcs01/Wiki-Apple/wiki/Macintosh
-
 
 (5) Apple Store  https://github.com/lcs01/Wiki-Apple/wiki/Apple-Store
 
 
 ----------------------------------------------------------------------------------------------------------------------
-3/ Google 
+3/ Google :
 https://github.com/lcs01/Wiki-Google
 
 (1) Moteur de recherche 
@@ -53,19 +49,19 @@ https://github.com/lcs01/Wiki-Google
 
 
 ----------------------------------------------------------------------------------------------------------------------
-4/ Android 
+4/ Android :
 
 
 
 ----------------------------------------------------------------------------------------------------------------------
-5/ CPU
+5/ CPU :
 
 
 (1) Présentation 
 
 
 ----------------------------------------------------------------------------------------------------------------------
-6/ BIOS  
+6/ BIOS  :
 https://github.com/lcs01/WikiBIOS
 
 
@@ -74,44 +70,39 @@ https://github.com/lcs01/WikiBIOS
 
 
 ----------------------------------------------------------------------------------------------------------------------
-7/ Dom 
+7/ Dom :
 https://github.com/lcs01/WikiDOM  
 
 (1) Présentation 
 
 
 ----------------------------------------------------------------------------------------------------------------------
-8/ Terminal
+8/ Terminal :
  https://github.com/lcs01/WikiTerminal
 
 
 (1) Présentation https://github.com/lcs01/WikiTerminal/wiki/Presentation
 
 
-----------------------------------------------------------------------------------------------------------------------9/ Les logiciels 
+----------------------------------------------------------------------------------------------------------------------9/ Les logiciels :
 https://github.com/lcs01/Wiki-Softwares
 
 (1) Brackets  https://github.com/lcs01/Wiki-Softwares/wiki/Brackets
 
-
-
 (2) Visual Studio Code https://github.com/lcs01/Wiki-Softwares/wiki/Visual-Studio-Code
-
 
 (3) Eclipse https://github.com/lcs01/Wiki-Softwares/wiki/Eclipse
 
 1. Eclipse  
 2. Eclipse J2EE
 
-
 (4) DIA https://github.com/lcs01/Wiki-Softwares/wiki/DIA
-
 
 (5) Netbeans  https://github.com/lcs01/Wiki-Softwares/wiki/Netbeans
 
 
 ----------------------------------------------------------------------------------------------------------------------
-6/  Cyber-Sécurité
+6/  Cyber-Sécurité :
 
 (1) Cryptage
 
@@ -126,7 +117,7 @@ https://github.com/lcs01/Wiki-Softwares
 
 
 ----------------------------------------------------------------------------------------------------------------------
-6/  Blockchain
+6/  Blockchain :
 
 (1) Bitcoin
 
@@ -139,11 +130,10 @@ https://github.com/lcs01/Wiki-Softwares
 
 
 
-
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 **5. Langages de programmation **
 
-1/ Paradigme de langages de programmation
+1/ Paradigme de langages de programmation :
  https://github.com/lcs01/Wiki-Paradygme-
 
 (1) Programmation orientée objet 
@@ -170,7 +160,7 @@ https://github.com/lcs01/Wiki-Softwares
 7. Les Objets  https://github.com/lcs01/WikiJava/wiki/Les-objets
 
 ----------------------------------------------------------------------------------------------------------------------
-(2) JavaScript
+(2) JavaScript :
 
 1. Présentation  https://github.com/lcs01/WikiJavaScript/wiki/Presentation
 2. Angular  https://github.com/lcs01/WikiJavaScript/wiki/Angular
@@ -286,7 +276,7 @@ https://github.com/lcs01/Wiki-Softwares
 ----------------------------------------------------------------------------------------------------------------------
 ----------------------------------------------------------------------------------------------------------------------
 ----------------------------------------------------------------------------------------------------------------------
-**English https://github.com/lcs01/Wiki-English **
+**English : https://github.com/lcs01/Wiki-English **
 
 (1) Vocabulary
 1. Les mots courants
@@ -297,6 +287,6 @@ https://github.com/lcs01/Wiki-Softwares
 
 ----------------------------------------------------------------------------------------------------------------------
 ----------------------------------------------------------------------------------------------------------------------
-----------------------------------------------------------------------------------------------------------------------
+
 
  
