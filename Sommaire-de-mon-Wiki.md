@@ -9,13 +9,12 @@ Simplon : https://github.com/lcs01/Wiki-Sommaire/wiki/Simplon
 Mes projets : https://github.com/lcs01/Wiki-Sommaire/wiki/Mes-projets
 
 
-----------------------------------------------------------------------------------------------------------------------
-----------------------------------------------------------------------------------------------------------------------
-**Informatique **
-https://github.com/lcs01/WikiComputing
-
 
 ----------------------------------------------------------------------------------------------------------------------
+**Informatique ** https://github.com/lcs01/WikiComputing
+
+
+
 1/ Linux: 
 
 (1) Ubuntu
