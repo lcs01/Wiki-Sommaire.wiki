@@ -1,8 +1,8 @@
  SOMMAIRE WIKI
 
-- Les méthodes de travail et d'apprentissage : https://github.com/lcs01/Wiki-Sommaire/wiki/Methodes-de-travail-et-d'apprentissage
+- Les méthodes de travail et d'apprentissage : https://github.com/lcs01/Methodes-travail-et-apprentissage/wiki
 
- - Le monde du travail  : https://github.com/lcs01/Wiki-Sommaire/wiki/Le-monde-du-travail
+ - Le monde du travail  : https://github.com/lcs01/Wiki-Sommaire/wiki/Le-monde-du-travail/wiki
 
 ----------------------------------------------------------------------------------------------------------------------
 
