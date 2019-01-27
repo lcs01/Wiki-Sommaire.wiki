@@ -2,8 +2,6 @@
 
 - Les méthodes de travail et d'apprentissage : https://github.com/lcs01/Methodes-travail-et-apprentissage/wiki
 
- - Le monde du travail  : https://github.com/lcs01/Wiki-Sommaire/wiki/Le-monde-du-travail/wiki
-
 ----------------------------------------------------------------------------------------------------------------------
 
  - Simplon : https://github.com/lcs01/Wiki-Sommaire/wiki/Simplon
