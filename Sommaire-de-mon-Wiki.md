@@ -1,6 +1,6 @@
  SOMMAIRE WIKI
 
-Apprendre à apprendre : https://github.com/lcs01/Wiki-Sommaire/wiki/Apprendre-%C3%A0-apprendre
+Les méthodes de travail et d'apprentissage : https://github.com/lcs01/Wiki-Sommaire/wiki/Apprendre-%C3%A0-apprendre
 
 Le monde du travail  : https://github.com/lcs01/Wiki-Sommaire/wiki/Le-monde-du-travail
 
