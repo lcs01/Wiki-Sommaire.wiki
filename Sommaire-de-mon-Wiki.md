@@ -14,228 +14,72 @@ Mathématiques :  https://github.com/lcs01/WikiMathematiques
 
 
 
---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-**5. Langages de programmation **
+----------------------------------------------------------------------------------------------------------------------
+Langages de programmation 
 
 1/ Paradigme de langages de programmation :
  https://github.com/lcs01/Wiki-Paradygme-
 
-(1) Programmation orientée objet 
-
-1. Les objets
-2. Héritage
-
-
-(2) Programmation fonctionnelle
-
-
-
 ----------------------------------------------------------------------------------------------------------------------
-3/ Les différents langages :
+2/ Les différents langages :
 
 (1) Java https://github.com/lcs01/WikiJava 
 
-1. Présentation https://github.com/lcs01/WikiJava/wiki/Presentation 
-2. IDE https://github.com/lcs01/WikiJava/wiki/IDE
-3. Les conditions
-4. Les classes https://github.com/lcs01/WikiJava/wiki/IDE
-5. Les opérateurs https://github.com/lcs01/WikiJava/wiki/IDE
-6. Algorithmique (en JAVA)  https://github.com/lcs01/WikiJava/wiki/Algorithmique-JAVA
-7. Les Objets  https://github.com/lcs01/WikiJava/wiki/Les-objets
-
-----------------------------------------------------------------------------------------------------------------------
 (2) JavaScript : https://github.com/lcs01/WikiJavaScript/wiki
 
-1. Présentation  https://github.com/lcs01/WikiJavaScript/wiki/Presentation
-2. Angular  https://github.com/lcs01/WikiJavaScript/wiki/Angular
-3. jQuery https://github.com/lcs01/WikiJavaScript/wiki/jQuery
-4. nodeJS  https://github.com/lcs01/WikiJavaScript/wiki/nodeJS
-5. vueJS  https://github.com/lcs01/WikiJavaScript/wiki/vueJS
-
-----------------------------------------------------------------------------------------------------------------------
 (3) HTML https://github.com/lcs01/WikiHTML
 
-1. Présentation
-
-----------------------------------------------------------------------------------------------------------------------
 (4) CSS https://github.com/lcs01/WikiCSS (Websites)
 
-1. Présentation
-
-----------------------------------------------------------------------------------------------------------------------
 (5) Kotlin https://github.com/lcs01/Wiki-Kotlin (Applications mobiles)
 
-1. Présentation 
-
-----------------------------------------------------------------------------------------------------------------------
 (6) SASS https://github.com/lcs01/WikiSASS (Websites)
 
-1. Présentation
-
-----------------------------------------------------------------------------------------------------------------------
 (7) php  https://github.com/lcs01/WikiPhp- (Websites, communiquer avec la base de donnée)
 
-1. Présentation
-
-----------------------------------------------------------------------------------------------------------------------
 (8) Ruby on Tails Ruby on Tails: https://github.com/lcs01/WikiRuby
-1. 
 
-----------------------------------------------------------------------------------------------------------------------
 (9) Objective-C : https://github.com/lcs01/WikiObjective-C
 
-1. 
-----------------------------------------------------------------------------------------------------------------------
 (10) C# : https://github.com/lcs01/WikiCsharp
 
-1.
+Python : https://github.com/lcs01/WikiPython
 
-----------------------------------------------------------------------------------------------------------------------
-(11) Python : https://github.com/lcs01/WikiPython
-
-
-----------------------------------------------------------------------------------------------------------------------
-(12) mySQL: https://github.com/lcs01/Wiki-mySQL (Websites, base de données)
-
-
-
-
-
-
-
-
-
-
-
+mySQL: https://github.com/lcs01/Wiki-mySQL (Websites, base de données)
 
 
 ----------------------------------------------------------------------------------------------------------------------
-----------------------------------------------------------------------------------------------------------------------
-----------------------------------------------------------------------------------------------------------------------
-**Sites Web https://github.com/lcs01/WikiWebSites**
-
-1/ 
+Sites Web https://github.com/lcs01/WikiWebSites
 
 
-
-
-
-
+Applications
 
 
 ----------------------------------------------------------------------------------------------------------------------
-----------------------------------------------------------------------------------------------------------------------
-----------------------------------------------------------------------------------------------------------------------
-**Création d’applications**
+Informatique : https://github.com/lcs01/WikiComputing
 
-1/ 
+Les entreprises : 
 
+Microsoft : 
+
+Windows https://github.com/lcs01/Wiki-Windows
+
+Apple https://github.com/lcs01/Wiki-Apple  
+
+Google https://github.com/lcs01/Wiki-Google
+
+Android : https://github.com/lcs01/Wiki-Android/wiki
+
+CPU : 
+
+BIOS  https://github.com/lcs01/WikiBIOS
+
+Dom https://github.com/lcs01/WikiDOM 
+
+Terminal https://github.com/lcs01/WikiTerminal
  
+Les logiciels https://github.com/lcs01/Wiki-Softwares
 
+Cyber-Sécurité 
 
-----------------------------------------------------------------------------------------------------------------------
-**Informatique ** https://github.com/lcs01/WikiComputing
-
-
-
-[1 : Linux] 
-
-(1) Ubuntu
-
-
-
-----------------------------------------------------------------------------------------------------------------------
-
-
-
-[2 : Windows https://github.com/lcs01/Wiki-Windows]
-
-
-(1) Présentation 
-
-
-
-
-----------------------------------------------------------------------------------------------------------------------
-
-
-
-[3 : Apple https://github.com/lcs01/Wiki-Apple  ]
-
-
-(1) Présentation  https://github.com/lcs01/Wiki-Apple/wiki/Presentation
-
-(2) Iphone  https://github.com/lcs01/Wiki-Apple/wiki/IPhone
-
-(3). iOS
-
-(4) Macintosh  hhttps://github.com/lcs01/Wiki-Apple/wiki/Macintosh
-
-(5) Apple Store  https://github.com/lcs01/Wiki-Apple/wiki/Apple-Store
-
-
-
-----------------------------------------------------------------------------------------------------------------------
-
-
-
-
-[4 : Google https://github.com/lcs01/Wiki-Google]
-
-(1) Moteur de recherche 
-
-
-
-
-
-----------------------------------------------------------------------------------------------------------------------
-
-
-
-[5 : Android ]
-
-
-
-
-----------------------------------------------------------------------------------------------------------------------
-
-
-
-
-[6 : CPU ]
-
-
-(1) Présentation 
-
-
-----------------------------------------------------------------------------------------------------------------------
-
-
-
-[7 :  BIOS  ]
-https://github.com/lcs01/WikiBIOS
-
-
-[8: Dom ]
-https://github.com/lcs01/WikiDOM 
-
-
-
-[9 : Terminal ]
- https://github.com/lcs01/WikiTerminal
-
-
-[10 : Les logiciels ]
-https://github.com/lcs01/Wiki-Softwares
-
-
-[11 : Cyber-Sécurité ]
-
-
-[12 : Blockchain ]
-
-
-
-
-
- 
+Blockchain 
