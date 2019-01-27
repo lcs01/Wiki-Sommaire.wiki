@@ -26,41 +26,41 @@ Langages de programmation
 ----------------------------------------------------------------------------------------------------------------------
 2/ Les différents langages :
 
- - Java https://github.com/lcs01/WikiJava (Applications mobiles, Logiciels, Jeux videos)
+ - Java https://github.com/lcs01/WikiJava/wiki (Applications mobiles, Logiciels, Jeux videos)
 
  - JavaScript : https://github.com/lcs01/WikiJavaScript/wiki (Websites, Applications, Jeux videos) 
 
- - HTML https://github.com/lcs01/WikiHTML (Websites)
+ - HTML https://github.com/lcs01/WikiHTML/wiki (Websites)
  
- - CSS https://github.com/lcs01/WikiCSS (Websites)
+ - CSS https://github.com/lcs01/WikiCSS/wiki (Websites)
 
- - Kotlin https://github.com/lcs01/Wiki-Kotlin (Applications mobiles, Google)
+ - Kotlin https://github.com/lcs01/Wiki-Kotlin/wiki(Applications mobiles, Google)
 
- - SASS https://github.com/lcs01/WikiSASS (CSS, Websites)
+ - SASS https://github.com/lcs01/WikiSASS/wiki (CSS, Websites)
 
- - php  https://github.com/lcs01/WikiPhp- (Websites, communiquer avec la base de donnée)
+ - php  https://github.com/lcs01/WikiPhp-/wiki (Websites, communiquer avec la base de donnée)
 
- - Ruby on Tails Ruby on Tails: https://github.com/lcs01/WikiRuby
+ - Ruby on Tails Ruby on Tails: https://github.com/lcs01/WikiRuby/wiki
 
- - Objective-C : https://github.com/lcs01/WikiObjective-C
+ - Objective-C : https://github.com/lcs01/WikiObjective-C/wiki
 
- - C# : https://github.com/lcs01/WikiCsharp
+ - C# : https://github.com/lcs01/WikiCsharp/wiki
 
- - Python : https://github.com/lcs01/WikiPython
+ - Python : https://github.com/lcs01/WikiPython/wiki
  
- - mySQL: https://github.com/lcs01/Wiki-mySQL (Websites, base de données)
+ - mySQL: https://github.com/lcs01/Wiki-mySQL/wiki (Websites, base de données)
 
 
 ----------------------------------------------------------------------------------------------------------------------
 
-- Sites Web https://github.com/lcs01/WikiWebSites
+- Sites Web https://github.com/lcs01/WikiWebSites/wiki
 
 
 - Applications
 
 
 ----------------------------------------------------------------------------------------------------------------------
-Informatique : https://github.com/lcs01/WikiComputing
+Informatique : https://github.com/lcs01/WikiComputing/wiki
 
 - CPU : 
 
