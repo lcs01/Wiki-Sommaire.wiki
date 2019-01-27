@@ -22,7 +22,7 @@ Mathématiques :  https://github.com/lcs01/WikiMathematiques
 Langages de programmation 
 
 1/ Paradigme de langages de programmation :
- https://github.com/lcs01/Wiki-Paradygme-
+ https://github.com/lcs01/Wiki-Paradygme-/wiki
 
 ----------------------------------------------------------------------------------------------------------------------
 2/ Les différents langages :
