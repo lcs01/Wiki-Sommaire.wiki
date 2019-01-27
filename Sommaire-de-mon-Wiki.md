@@ -1,21 +1,20 @@
  SOMMAIRE WIKI
 
-Les méthodes de travail et d'apprentissage : https://github.com/lcs01/Wiki-Sommaire/wiki/Methodes-de-travail-et-d'apprentissage
+- Les méthodes de travail et d'apprentissage : https://github.com/lcs01/Wiki-Sommaire/wiki/Methodes-de-travail-et-d'apprentissage
 
-Le monde du travail  : https://github.com/lcs01/Wiki-Sommaire/wiki/Le-monde-du-travail
-
-----------------------------------------------------------------------------------------------------------------------
-
-Simplon : https://github.com/lcs01/Wiki-Sommaire/wiki/Simplon
-
-Mes projets : https://github.com/lcs01/Wiki-Sommaire/wiki/Mes-projets
+ - Le monde du travail  : https://github.com/lcs01/Wiki-Sommaire/wiki/Le-monde-du-travail
 
 ----------------------------------------------------------------------------------------------------------------------
 
-English : https://github.com/lcs01/Wiki-English
+ - Simplon : https://github.com/lcs01/Wiki-Sommaire/wiki/Simplon
 
-Mathématiques :  https://github.com/lcs01/WikiMathematiques
+ - Mes projets : https://github.com/lcs01/Wiki-Sommaire/wiki/Mes-projets
 
+----------------------------------------------------------------------------------------------------------------------
+
+ - English : https://github.com/lcs01/Wiki-English
+
+ - Mathématiques :  https://github.com/lcs01/WikiMathematiques
 
 
 ----------------------------------------------------------------------------------------------------------------------
@@ -27,63 +26,67 @@ Langages de programmation
 ----------------------------------------------------------------------------------------------------------------------
 2/ Les différents langages :
 
-(1) Java https://github.com/lcs01/WikiJava 
+ - Java https://github.com/lcs01/WikiJava 
 
-(2) JavaScript : https://github.com/lcs01/WikiJavaScript/wiki
+ - JavaScript : https://github.com/lcs01/WikiJavaScript/wiki
 
-(3) HTML https://github.com/lcs01/WikiHTML
+ - HTML https://github.com/lcs01/WikiHTML
+ 
+ - CSS https://github.com/lcs01/WikiCSS (Websites)
 
-(4) CSS https://github.com/lcs01/WikiCSS (Websites)
+ - Kotlin https://github.com/lcs01/Wiki-Kotlin (Applications mobiles)
 
-(5) Kotlin https://github.com/lcs01/Wiki-Kotlin (Applications mobiles)
+ - SASS https://github.com/lcs01/WikiSASS (Websites)
 
-(6) SASS https://github.com/lcs01/WikiSASS (Websites)
+ - php  https://github.com/lcs01/WikiPhp- (Websites, communiquer avec la base de donnée)
 
-(7) php  https://github.com/lcs01/WikiPhp- (Websites, communiquer avec la base de donnée)
+ - Ruby on Tails Ruby on Tails: https://github.com/lcs01/WikiRuby
 
-(8) Ruby on Tails Ruby on Tails: https://github.com/lcs01/WikiRuby
+ - Objective-C : https://github.com/lcs01/WikiObjective-C
 
-(9) Objective-C : https://github.com/lcs01/WikiObjective-C
+ - C# : https://github.com/lcs01/WikiCsharp
 
-(10) C# : https://github.com/lcs01/WikiCsharp
-
-Python : https://github.com/lcs01/WikiPython
-
-mySQL: https://github.com/lcs01/Wiki-mySQL (Websites, base de données)
+ - Python : https://github.com/lcs01/WikiPython
+ 
+ - mySQL: https://github.com/lcs01/Wiki-mySQL (Websites, base de données)
 
 
 ----------------------------------------------------------------------------------------------------------------------
-Sites Web https://github.com/lcs01/WikiWebSites
+
+- Sites Web https://github.com/lcs01/WikiWebSites
 
 
-Applications
+- Applications
 
 
 ----------------------------------------------------------------------------------------------------------------------
 Informatique : https://github.com/lcs01/WikiComputing
 
+- CPU : 
+
+- BIOS  https://github.com/lcs01/WikiBIOS
+
+- Dom https://github.com/lcs01/WikiDOM 
+
+- Terminal https://github.com/lcs01/WikiTerminal
+  
+- Les logiciels https://github.com/lcs01/Wiki-Softwares
+
+- Cyber-Sécurité 
+
+- Blockchain 
+
+----------------------------------------------------------------------------------------------------------------------
+
 Les entreprises : 
 
-Microsoft : 
+- Microsoft : 
 
-Windows https://github.com/lcs01/Wiki-Windows
+- Windows https://github.com/lcs01/Wiki-Windows
 
-Apple https://github.com/lcs01/Wiki-Apple  
+- Apple https://github.com/lcs01/Wiki-Apple  
 
-Google https://github.com/lcs01/Wiki-Google
+- Google https://github.com/lcs01/Wiki-Google
 
-Android : https://github.com/lcs01/Wiki-Android/wiki
+- Android : https://github.com/lcs01/Wiki-Android/wiki
 
-CPU : 
-
-BIOS  https://github.com/lcs01/WikiBIOS
-
-Dom https://github.com/lcs01/WikiDOM 
-
-Terminal https://github.com/lcs01/WikiTerminal
- 
-Les logiciels https://github.com/lcs01/Wiki-Softwares
-
-Cyber-Sécurité 
-
-Blockchain 
