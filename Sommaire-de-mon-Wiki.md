@@ -24,19 +24,19 @@ Paradigme de langages de programmation :
 ----------------------------------------------------------------------------------------------------------------------
  Les différents langages :
 
- - Java https://github.com/lcs01/WikiJava/wiki (Applications mobiles, Logiciels, Jeux videos)
+ - Java https://github.com/lcs01/WikiJava/wiki 
 
- - JavaScript : https://github.com/lcs01/WikiJavaScript/wiki (Websites, Applications, Jeux videos) 
+ - JavaScript : https://github.com/lcs01/WikiJavaScript/wiki 
 
- - HTML https://github.com/lcs01/WikiHTML/wiki (Websites)
+ - HTML https://github.com/lcs01/WikiHTML/wiki 
  
- - CSS https://github.com/lcs01/WikiCSS/wiki (Websites)
+ - CSS https://github.com/lcs01/WikiCSS/wiki 
 
- - Kotlin https://github.com/lcs01/Wiki-Kotlin/wiki(Applications mobiles, Google)
+ - Kotlin https://github.com/lcs01/Wiki-Kotlin/wiki
 
- - SASS https://github.com/lcs01/WikiSASS/wiki (CSS, Websites)
+ - SASS https://github.com/lcs01/WikiSASS/wiki 
 
- - php  https://github.com/lcs01/WikiPhp-/wiki (Websites, communiquer avec la base de donnée)
+ - php  https://github.com/lcs01/WikiPhp-/wiki 
 
  - Ruby on Tails Ruby on Tails: https://github.com/lcs01/WikiRuby/wiki
 
@@ -46,7 +46,7 @@ Paradigme de langages de programmation :
 
  - Python : https://github.com/lcs01/WikiPython/wiki
  
- - mySQL: https://github.com/lcs01/Wiki-mySQL/wiki (Websites, base de données)
+ - mySQL: https://github.com/lcs01/Wiki-mySQL/wiki 
 
 
 ----------------------------------------------------------------------------------------------------------------------
