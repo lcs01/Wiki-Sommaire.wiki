@@ -26,7 +26,7 @@ Langages de programmation
 ----------------------------------------------------------------------------------------------------------------------
 2/ Les différents langages :
 
- - Java https://github.com/lcs01/WikiJava (Applications mobiles)
+ - Java https://github.com/lcs01/WikiJava (Applications mobiles, logiciels)
 
  - JavaScript : https://github.com/lcs01/WikiJavaScript/wiki (Websites, Applications, Jeux videos) 
 
