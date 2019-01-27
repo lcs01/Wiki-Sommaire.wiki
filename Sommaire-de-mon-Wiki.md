@@ -5,11 +5,6 @@
 
 - Les méthodes de travail et d'apprentissage : https://github.com/lcs01/Methodes-travail-et-apprentissage/wiki
 
-----------------------------------------------------------------------------------------------------------------------
-
- - Simplon : https://github.com/lcs01/Wiki-Sommaire/wiki/Simplon
-
- - Mes projets : https://github.com/lcs01/Wiki-Sommaire/wiki/Mes-projets
 
 ----------------------------------------------------------------------------------------------------------------------
 
