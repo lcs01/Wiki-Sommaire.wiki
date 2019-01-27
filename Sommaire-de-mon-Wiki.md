@@ -80,11 +80,10 @@ Les entreprises :
 
 - Microsoft : 
 
-- Windows https://github.com/lcs01/Wiki-Windows
+- Windows https://github.com/lcs01/Wiki-Windows/wiki
 
-- Apple https://github.com/lcs01/Wiki-Apple  
+- Apple https://github.com/lcs01/Wiki-Apple/wiki
 
-- Google https://github.com/lcs01/Wiki-Google
+- Google https://github.com/lcs01/Wiki-Google/wiki
 
-- Android : https://github.com/lcs01/Wiki-Android/wiki
 
