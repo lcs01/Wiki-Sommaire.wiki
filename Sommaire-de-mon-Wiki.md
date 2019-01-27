@@ -26,17 +26,17 @@ Langages de programmation
 ----------------------------------------------------------------------------------------------------------------------
 2/ Les différents langages :
 
- - Java https://github.com/lcs01/WikiJava 
+ - Java https://github.com/lcs01/WikiJava (Applications mobiles)
 
- - JavaScript : https://github.com/lcs01/WikiJavaScript/wiki
+ - JavaScript : https://github.com/lcs01/WikiJavaScript/wiki (Websites, Applications, Jeux videos) 
 
- - HTML https://github.com/lcs01/WikiHTML
+ - HTML https://github.com/lcs01/WikiHTML (Websites)
  
  - CSS https://github.com/lcs01/WikiCSS (Websites)
 
- - Kotlin https://github.com/lcs01/Wiki-Kotlin (Applications mobiles)
+ - Kotlin https://github.com/lcs01/Wiki-Kotlin (Applications mobiles, Google)
 
- - SASS https://github.com/lcs01/WikiSASS (Websites)
+ - SASS https://github.com/lcs01/WikiSASS (CSS, Websites)
 
  - php  https://github.com/lcs01/WikiPhp- (Websites, communiquer avec la base de donnée)
 
