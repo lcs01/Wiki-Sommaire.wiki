@@ -18,11 +18,11 @@
 ----------------------------------------------------------------------------------------------------------------------
 Langages de programmation 
 
-1/ Paradigme de langages de programmation :
+Paradigme de langages de programmation :
  https://github.com/lcs01/Wiki-Paradygme-/wiki
 
 ----------------------------------------------------------------------------------------------------------------------
-2/ Les différents langages :
+ Les différents langages :
 
  - Java https://github.com/lcs01/WikiJava/wiki (Applications mobiles, Logiciels, Jeux videos)
 
