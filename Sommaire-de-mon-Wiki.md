@@ -4,9 +4,13 @@ Les méthodes de travail et d'apprentissage : https://github.com/lcs01/Wiki-Somm
 
 Le monde du travail  : https://github.com/lcs01/Wiki-Sommaire/wiki/Le-monde-du-travail
 
+----------------------------------------------------------------------------------------------------------------------
+
 Simplon : https://github.com/lcs01/Wiki-Sommaire/wiki/Simplon
 
 Mes projets : https://github.com/lcs01/Wiki-Sommaire/wiki/Mes-projets
+
+----------------------------------------------------------------------------------------------------------------------
 
 English : https://github.com/lcs01/Wiki-English
 
