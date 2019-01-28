@@ -19,6 +19,8 @@ Langages de programmation
  - Paradigme de langages de programmation :
  https://github.com/lcs01/Wiki-Paradygme-/wiki
 
+ - Dom https://github.com/lcs01/WikiDOM/wiki
+
 ----------------------------------------------------------------------------------------------------------------------
  Les différents langages :
 
@@ -68,8 +70,6 @@ Informatique : https://github.com/lcs01/WikiComputing/wiki
  - CPU : 
 
  - BIOS  https://github.com/lcs01/WikiBIOS/wiki
-
- - Dom https://github.com/lcs01/WikiDOM/wiki
 
  - Terminal https://github.com/lcs01/WikiTerminal/wiki
   
