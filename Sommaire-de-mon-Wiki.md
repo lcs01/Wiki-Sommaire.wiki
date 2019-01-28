@@ -81,15 +81,19 @@ Informatique : https://github.com/lcs01/WikiComputing/wiki
 
 Les entreprises : 
 
-- Microsoft : 
+ - Microsoft : 
 
-- Windows https://github.com/lcs01/Wiki-Windows/wiki
+ - Windows https://github.com/lcs01/Wiki-Windows/wiki
 
-- Apple https://github.com/lcs01/Wiki-Apple/wiki
+ - Apple https://github.com/lcs01/Wiki-Apple/wiki
 
-- Google https://github.com/lcs01/Wiki-Google/wiki
+ - Google https://github.com/lcs01/Wiki-Google/wiki
 
-- Oracle
+ - Oracle
+ 
+ -W3C
+
+ 
 
 
 
