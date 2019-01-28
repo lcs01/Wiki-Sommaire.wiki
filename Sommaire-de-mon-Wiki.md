@@ -8,9 +8,9 @@
 
 ----------------------------------------------------------------------------------------------------------------------
 
- - English : https://github.com/lcs01/Wiki-English
+ - English : https://github.com/lcs01/Wiki-English/wiki
 
- - Mathématiques :  https://github.com/lcs01/WikiMathematiques
+ - Mathématiques :  https://github.com/lcs01/WikiMathematiques/wiki
 
 
 ----------------------------------------------------------------------------------------------------------------------
@@ -65,13 +65,13 @@ Informatique : https://github.com/lcs01/WikiComputing/wiki
 
  - CPU : 
 
- - BIOS  https://github.com/lcs01/WikiBIOS
+ - BIOS  https://github.com/lcs01/WikiBIOS/wiki
 
- - Dom https://github.com/lcs01/WikiDOM 
+ - Dom https://github.com/lcs01/WikiDOM/wiki
 
- - Terminal https://github.com/lcs01/WikiTerminal
+ - Terminal https://github.com/lcs01/WikiTerminal/wiki
   
- - Les logiciels https://github.com/lcs01/Wiki-Softwares
+ - Les logiciels https://github.com/lcs01/Wiki-Softwares/wiki
 
  - Système de gestion de contenu https://github.com/lcs01/Wiki-systeme-de-gestion-de-contenu/wiki
 
