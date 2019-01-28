@@ -50,12 +50,16 @@ Langages de programmation
 ----------------------------------------------------------------------------------------------------------------------
 
 
-- les IDE https://github.com/lcs01/Wiki-IDE/wiki
+ - les IDE https://github.com/lcs01/Wiki-IDE/wiki
 
-- Sites Web https://github.com/lcs01/WikiWebSites/wiki
+ - Système de gestion de contenu https://github.com/lcs01/Wiki-systeme-de-gestion-de-contenu/wiki
+
+ - Sites Web https://github.com/lcs01/WikiWebSites/wiki
 
 
-- Applications
+ - Applications
+
+
 
 
 ----------------------------------------------------------------------------------------------------------------------
@@ -70,8 +74,6 @@ Informatique : https://github.com/lcs01/WikiComputing/wiki
  - Terminal https://github.com/lcs01/WikiTerminal/wiki
   
  - Les logiciels https://github.com/lcs01/Wiki-Softwares/wiki
-
- - Système de gestion de contenu https://github.com/lcs01/Wiki-systeme-de-gestion-de-contenu/wiki
 
  - Cyber-Sécurité 
 
