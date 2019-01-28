@@ -81,7 +81,6 @@ Informatique : https://github.com/lcs01/WikiComputing/wiki
 
 Les entreprises : 
 
-----------------------------------------------------------------------------------------------------------------------
 - Microsoft : 
 
 - Windows https://github.com/lcs01/Wiki-Windows/wiki
