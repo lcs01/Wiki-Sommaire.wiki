@@ -1,13 +1,13 @@
 
 
-- Les méthodes de travail et d'apprentissage : https://github.com/lcs01/Methodes-travail-et-apprentissage/wiki
+- [Les méthodes de travail et d'apprentissage](https://github.com/lcs01/Methodes-travail-et-apprentissage/wiki)
 
 
 ----------------------------------------------------------------------------------------------------------------------
 
- - English : https://github.com/lcs01/Wiki-English/wiki
+ - [English](https://github.com/lcs01/Wiki-English/wiki)
 
- - Mathématiques :  https://github.com/lcs01/WikiMathematiques/wiki
+ - [Mathématiques](https://github.com/lcs01/WikiMathematiques/wiki)
 
 
 ----------------------------------------------------------------------------------------------------------------------
@@ -15,64 +15,63 @@ Langages de programmation
 ----------------------------------------------------------------------------------------------------------------------
 
 
- - Paradigme de langages de programmation :
- https://github.com/lcs01/Wiki-Paradygme-/wiki
+ - [Paradigme de langages de programmation](https://github.com/lcs01/Wiki-Paradygme-/wiki)
 
- - Dom https://github.com/lcs01/WikiDOM/wiki
+ - [Dom](https://github.com/lcs01/WikiDOM/wiki)
 
 ----------------------------------------------------------------------------------------------------------------------
  Les différents langages :
 
- - Java https://github.com/lcs01/WikiJava/wiki 
+ - [Java](https://github.com/lcs01/WikiJava/wiki)
 
- - JavaScript : https://github.com/lcs01/WikiJavaScript/wiki 
+ - [JavaScript](https://github.com/lcs01/WikiJavaScript/wiki)
 
- - HTML https://github.com/lcs01/WikiHTML/wiki 
+ - [HTML](https://github.com/lcs01/WikiHTML/wiki)
  
- - CSS https://github.com/lcs01/WikiCSS/wiki 
+ - [CSS](https://github.com/lcs01/WikiCSS/wiki)
 
- - Kotlin https://github.com/lcs01/Wiki-Kotlin/wiki
+ - [Kotlin](https://github.com/lcs01/Wiki-Kotlin/wiki)
 
- - SASS https://github.com/lcs01/WikiSASS/wiki 
+ - [SASS](https://github.com/lcs01/WikiSASS/wiki)
 
- - php  https://github.com/lcs01/WikiPhp-/wiki 
+ - [php](https://github.com/lcs01/WikiPhp-/wiki)
 
- - Ruby on Tails: https://github.com/lcs01/WikiRuby/wiki
+ - [Ruby on Tails](https://github.com/lcs01/WikiRuby/wiki)
 
- - Objective-C : https://github.com/lcs01/WikiObjective-C/wiki
+ - [Objective-C](https://github.com/lcs01/WikiObjective-C/wiki)
 
- - C# : https://github.com/lcs01/WikiCsharp/wiki
+ - [C#](https://github.com/lcs01/WikiCsharp/wiki)
 
- - Python : https://github.com/lcs01/WikiPython/wiki
+ - [Python](https://github.com/lcs01/WikiPython/wiki)
  
- - mySQL: https://github.com/lcs01/Wiki-mySQL/wiki 
+ - [mySQL](https://github.com/lcs01/Wiki-mySQL/wiki)
 
 
 ----------------------------------------------------------------------------------------------------------------------
 
 
- - les IDE https://github.com/lcs01/Wiki-IDE/wiki
+ - [les IDE](https://github.com/lcs01/Wiki-IDE/wiki)
 
- - Système de gestion de contenu https://github.com/lcs01/Wiki-systeme-de-gestion-de-contenu/wiki
+ - [Système de gestion de contenu](https://github.com/lcs01/Wiki-systeme-de-gestion-de-contenu/wiki)
 
- - Sites Web https://github.com/lcs01/WikiWebSites/wiki
+ - (Sites Web](https://github.com/lcs01/WikiWebSites/wiki)
 
 
  - Applications
 
 
 ----------------------------------------------------------------------------------------------------------------------
-Informatique   https://github.com/lcs01/WikiComputing/wiki
+Informatique   https://github.com/lcs01/WikiComputing/wiki)
 ----------------------------------------------------------------------------------------------------------------------
 
 
- - CPU : 
+ - CPU 
 
- - BIOS  https://github.com/lcs01/WikiBIOS/wiki
+ - [BIOS](https://github.com/lcs01/WikiBIOS/wiki)
 
- - Terminal https://github.com/lcs01/WikiTerminal/wiki
+ - [Terminal](https://github.com/lcs01/WikiTerminal/wiki)
   
- - Les logiciels https://github.com/lcs01/Wiki-Softwares/wiki
+ - [Les logiciels](https://github.com/lcs01/Wiki-Softwares/wiki)
 
  - Cyber-Sécurité 
 
@@ -83,13 +82,13 @@ Informatique   https://github.com/lcs01/WikiComputing/wiki
 Les entreprises  
 ----------------------------------------------------------------------------------------------------------------------
 
- - Microsoft : 
+ - Microsoft 
 
- - Windows https://github.com/lcs01/Wiki-Windows/wiki
+ - [Windows](https://github.com/lcs01/Wiki-Windows/wiki)
 
- - Apple https://github.com/lcs01/Wiki-Apple/wiki
+ - [Apple](https://github.com/lcs01/Wiki-Apple/wiki)
 
- - Google https://github.com/lcs01/Wiki-Google/wiki
+ - [Google](https://github.com/lcs01/Wiki-Google/wiki)
 
  - Oracle
  
