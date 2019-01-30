@@ -82,7 +82,7 @@ Langages de programmation
 Les entreprises  
 ----------------------------------------------------------------------------------------------------------------------
 
- - Microsoft 
+ - [Microsoft](https://github.com/lcs01/Wiki-Microsoft/wiki)
 
  - [Windows](https://github.com/lcs01/Wiki-Windows/wiki)
 
