@@ -20,7 +20,8 @@ Langages de programmation
  - [Dom](https://github.com/lcs01/WikiDOM/wiki)
 
 ----------------------------------------------------------------------------------------------------------------------
- Les différents langages :
+ Les différents langages 
+----------------------------------------------------------------------------------------------------------------------
 
  - [Java](https://github.com/lcs01/WikiJava/wiki)
 
