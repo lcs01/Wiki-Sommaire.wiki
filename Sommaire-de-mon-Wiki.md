@@ -57,7 +57,7 @@ Langages de programmation
  - [Sites Web](https://github.com/lcs01/WikiWebSites/wiki)
 
 
- - Applications
+ - [Applications](https://github.com/lcs01/Wiki-Applications/wiki)
 
 
 ----------------------------------------------------------------------------------------------------------------------
@@ -65,7 +65,7 @@ Langages de programmation
 ----------------------------------------------------------------------------------------------------------------------
 
 
- - CPU 
+ - [CPU](https://github.com/lcs01/Wiki-CPU/wiki)
 
  - [BIOS](https://github.com/lcs01/WikiBIOS/wiki)
 
@@ -73,9 +73,9 @@ Langages de programmation
   
  - [Les logiciels](https://github.com/lcs01/Wiki-Softwares/wiki)
 
- - Cyber-Sécurité 
+ - [Cyber-Sécurité](https://github.com/lcs01/Wiki-Cybersecurite/wiki)
 
- - Blockchain 
+ - [Blockchain](https://github.com/lcs01/Wiki-Blockchain/wiki)
 
 
 ----------------------------------------------------------------------------------------------------------------------
@@ -90,9 +90,9 @@ Les entreprises
 
  - [Google](https://github.com/lcs01/Wiki-Google/wiki)
 
- - Oracle
+ - [Oracle](https://github.com/lcs01/Wiki-Oracle-/wiki)
  
- - W3C
+ - [W3C](https://github.com/lcs01/Wiki-W3C/wiki)
 
  
 
