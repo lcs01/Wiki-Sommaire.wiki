@@ -42,7 +42,7 @@ Langages de programmation
 
  - [php](https://github.com/lcs01/WikiPhp-/wiki)
 
- - [Ruby on Tails](https://github.com/lcs01/WikiRuby/wiki)
+ - [Ruby on rails](https://github.com/lcs01/WikiRuby/wiki)
 
  - [Objective-C](https://github.com/lcs01/WikiObjective-C/wiki)
 
