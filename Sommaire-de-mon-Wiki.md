@@ -36,7 +36,7 @@ Langages de programmation
  - [Java](https://github.com/lcs01/WikiJava/wiki)
 
  - [JavaScript](https://github.com/lcs01/WikiJavaScript/wiki)
-     * Bibliothèque [Swing](https://github.com/lcs01/WikiJava/wiki/SWING-(Bibliotheque))
+     * [Bibliothèque Swing](https://github.com/lcs01/WikiJava/wiki/SWING-(Bibliotheque))
 
 
  - [HTML](https://github.com/lcs01/WikiHTML/wiki)
