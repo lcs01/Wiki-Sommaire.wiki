@@ -3,6 +3,8 @@
  - [Mon CV](https://github.com/lcs01/CV/blob/nouveauCV/MonCV20199.pdf) 
 
  - Pour le télécharger cliquez [ici](https://github.com/lcs01/CV/raw/nouveauCV/MonCV20199.pdf)
+
+ - [Mon linkedin](https://www.linkedin.com/in/lucas-flmnt-4894a0177/)
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
