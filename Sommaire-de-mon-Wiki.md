@@ -1,8 +1,8 @@
 ----------------------------------------------------------------------------------------------------------
 ----------------------------------------------------------------------------------------------------------
- - [Mon CV](https://github.com/lcs01/CV/blob/master/CVLucas.pdf) 
+ - [Mon CV](https://github.com/lcs01/CV/blob/master/CvLucas.pdf) 
 
- - Pour le télécharger cliquez [ici](https://github.com/lcs01/CV/raw/master/CVLucas.pdf)
+ - Pour le télécharger cliquez [ici](https://github.com/lcs01/CV/raw/master/CvLucas.pdf)
 
  - [Mon linkedin](https://www.linkedin.com/in/lucas-flmnt-4894a0177/)
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
